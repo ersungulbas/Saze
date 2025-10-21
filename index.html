@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaZe - Çok Yakında</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #004d40; /* Koyu Çam Yeşili / Deniz Yeşili */
+            --secondary-color: #ff9800; /* Amber/Turuncu */
+            --text-color: #333;
+            --light-bg: #f5f5f5;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .container {
+            flex-grow: 1;
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 40px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            object-fit: cover; /* Resmin oranını korurken div'i doldurur */
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        p.tagline {
+            font-size: 1.2em;
+            color: var(--text-color);
+            margin-bottom: 30px;
+        }
+
+        .coming-soon {
+            font-size: 3em;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 50px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 20px 0;
+            text-align: center;
+            margin-top: auto; /* Footer'ı sayfanın altına iter */
+            font-size: 0.9em;
+        }
+
+        footer address {
+            font-style: normal;
+            margin-top: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+            h2 {
+                font-size: 2em;
+            }
+            .coming-soon {
+                font-size: 2.5em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            p.tagline {
+                font-size: 1em;
+            }
+            .coming-soon {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SaZe</h1>
+    </header>
+
+    <div class="container">
+        <h2>Geleceği Şekillendiriyoruz</h2>
+        <p class="tagline">Enerji, konaklama ve üretim sektörlerinde yenilikçi çözümlerle geliyoruz.</p>
+
+        <img src="1.png" alt="SaZe faaliyet alanları kolajı: Güneş panelleri, modern bir otel lobisi ve şık bir çekme karavan" class="hero-image">
+
+        <p class="coming-soon">ÇOK YAKINDA</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 SaZe. Tüm Hakları Saklıdır.</p>
+        <address>
+            SaZe Konaklama ve Restoran Hizmetleri İnşaat Enerji Turizm Bilişim Ticaret Limited Şirketi<br>
+            Oran Mah. Zülfü Tiğrel Caddesi No 3 Çankaya Ankara
+        </address>
+    </footer>
+
+</body>
+</html>
